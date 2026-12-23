@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "split-scanned-photos"
+version = "0.1.0"
+description = "Split scanned photo album pages into separate, straightened photos. Runs offline."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+keywords = ["scanned photos", "photo album", "crop", "deskew", "old photos", "opencv", "digitize"]
+dependencies = ["opencv-python-headless>=4.8", "pillow>=10", "numpy>=1.24"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.scripts]
+split-photos = "split_photos:main"
+
+[project.urls]
+Homepage = "https://colorize.photos"
+Repository = "https://github.com/colorize-photos/split-scanned-photos"
+
+[tool.setuptools]
+py-modules = ["split_photos"]
